@@ -12,4 +12,4 @@ Our Values
 
 * Transparency. This platform is open source so the software can be examined and validated by anyone who wishes to do so. Furthermore, others are free to use the source code, with or without modification, to deploy and host their own private or public instances.
 
-* Free of advertisements. We believe that there is sufficient public interest in the sustenance and promotion of these values that sufficient funding will be willingly provided. All funding will be through anonymous donation. Donors will not recieve any special recognition or consideration because of their donations.
+* Free of advertisements. We believe that there is sufficient public interest in the sustenance and promotion of these values that sufficient funding will be willingly provided. All funding will be through anonymous donation. Donors will not receive any special recognition or consideration because of their donations.
